@@ -481,16 +481,51 @@ ul { list-style:none; }
     background:linear-gradient(135deg,rgba(var(--primary-rgb),.06),rgba(var(--accent-rgb),.04));
     border-color:rgba(var(--primary-rgb),.2);
 }
+.project-featured h3 { font-size:1.4rem; }
 .project-glow {
     position:absolute; top:-50%; right:-30%; width:300px; height:300px;
     background:radial-gradient(circle,rgba(var(--primary-rgb),.1),transparent 70%);
     border-radius:50%; pointer-events:none;
 }
+.project-label-row {
+    display:flex; align-items:center; justify-content:space-between; gap:1rem;
+    flex-wrap:wrap; margin-bottom:1rem;
+}
+.project-label-row .project-label { margin-bottom:0; }
 .project-label {
     display:inline-flex; align-items:center; gap:.4rem;
     font-size:.75rem; color:var(--accent); font-weight:600; text-transform:uppercase;
     letter-spacing:1.5px; margin-bottom:1rem;
 }
+.project-live {
+    display:inline-flex; align-items:center; gap:.4rem;
+    padding:.22rem .7rem; border-radius:50px;
+    font-size:.68rem; font-weight:700; letter-spacing:1.2px; text-transform:uppercase;
+    color:#04120f; background:var(--accent);
+    box-shadow:0 0 16px rgba(var(--accent-rgb),.4);
+}
+.project-live-dot {
+    width:7px; height:7px; border-radius:50%; background:#04120f;
+    animation:livePulse 1.6s ease-in-out infinite;
+}
+@keyframes livePulse {
+    0%,100% { opacity:1; transform:scale(1); }
+    50% { opacity:.4; transform:scale(.7); }
+}
+.project-links { display:flex; flex-wrap:wrap; gap:.7rem; margin-top:1.2rem; }
+.project-link {
+    display:inline-flex; align-items:center; gap:.45rem;
+    padding:.55rem 1.15rem; border-radius:50px;
+    font-size:.82rem; font-weight:600; color:#fff;
+    background:linear-gradient(135deg,var(--primary),#5a4cd4);
+    box-shadow:0 4px 18px rgba(var(--primary-rgb),.28);
+    transition:transform .3s, box-shadow .3s;
+}
+.project-link:hover {
+    transform:translateY(-2px);
+    box-shadow:0 8px 28px rgba(var(--primary-rgb),.45), 0 0 16px rgba(var(--accent-rgb),.18);
+}
+.project-link svg { flex-shrink:0; }
 .label-dot { width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent); }
 .project-card h3 { font-size:1.15rem; font-weight:700; margin-bottom:.3rem; font-family:'Space Grotesk',sans-serif; }
 .project-period { font-family:'JetBrains Mono',monospace; font-size:.8rem; color:var(--accent); margin-bottom:.8rem; }
